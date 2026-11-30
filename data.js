@@ -5,89 +5,85 @@ const CONFIG_SEMANAL = {
     firmaPublicaciones: "Contáctame y disfruta de tu nueva casa 🙌",
     whatsappPublicaciones: "📞 Ruby Sánchez: 999.970.167",
     whatsappDestino: "",
-    titulo: "Calendario Noviembre 2026",
-    rangoFechas: "Semana del martes 24 al sábado 28 de noviembre",
+    titulo: "Calendario Diciembre 2026",
+    rangoFechas: "Semana del martes 1 al sábado 5 de diciembre",
     publicaciones: [
         {
-            tipo: "video",
-            diaSemana: "Martes 24 de noviembre",
-            imagenes: ["img/24.jpg"],
-            copy: `🏡 ¡TERRENO EN VENTA EN BUJAMA!
+            tipo: "imagen",
+            diaSemana: "Martes 1 de diciembre",
+            imagenes: ["img/1.jpg"],
+            copy: `🏡✨ Comprar para vivir no es lo mismo que comprar para invertir.
 
-📍 Condominio Alto Bujama, km 90, Mala.
-💰 USD 50,000 | 147 m²
+Dos personas pueden elegir el mismo departamento, pero tener objetivos muy diferentes.
 
-✨ Características:
-✅ Lote con puntos de luz, agua y desagüe.
-✅ Condominio con piscina y jardines.
-✅ Elegante hall de piedra.
-✅ Áreas comunes bien mantenidas.
-✅ Mantenimiento: S/ 200.
+❤️ Si compras para vivir, priorizarás ubicación, comodidad, distribución y calidad de vida.
 
-🌴 ¡Construye tu casa de playa y disfruta de un entorno tranquilo!
+📈 Si compras para invertir, evaluarás rentabilidad, demanda de alquiler y valorización.
 
-📲 Agenda tu visita.`
+🔑 ¡No existe una propiedad ideal para todos! La mejor elección es la que se adapta a tus necesidades y objetivos. 🤝  `
         },
 
         {
             tipo: "video",
-            diaSemana: "Jueves 26 de noviembre",
-            imagenes: ["img/26.jpg"],
-            copy: `🏡 ¡CASA DE CAMPO EN VENTA EN CIENEGUILLA! 🌿
+            diaSemana: "Jueves 3 de diciembre",
+            imagenes: ["img/3.jpg"],
+            copy: `🏡 ¡DEPARTAMENTO AMOBLADO EN ALQUILER!
 
-📍 3.ª etapa de Cieneguilla, a 5 minutos del restaurante Mesa de Piedra.
+📍 Surco – Chacarilla
+💰 S/ 3,800 mensuales | 📐 64 m²
 
-💰 USD 340,000
+✅ 2 dormitorios con clóset.
+✅ 1 baño completo.
+✅ Sala-comedor acogedora.
+✅ Cocina americana equipada con gas natural.
+✅ Lavadora y agua caliente.
+✅ 1 cochera techada.
+✅ Tercer piso con vista interna.
 
-✨ Características:
-✅ 5 dormitorios, 2 con baño privado.
-✅ Amplia sala-comedor y cocina iluminada.
-✅ Piscina, pérgola y zona de parrilla.
-✅ Amplios jardines y área libre.
-✅ Estacionamiento para 8 vehículos.
-✅ Propiedad independizada y documentos en regla.
-✅ Sin pago de mantenimiento.`
+✨ Rooftop con terraza panorámica y zona de parrilla, accesibilidad para sillas de ruedas y seguridad los 365 días del año.
+`
+        },
+
+        {
+            tipo: "video",
+            diaSemana: "Viernes 4 de diciembre",
+            imagenes: ["img/4.jpg"],
+            copy: `🏢 ¡OFICINA O LOCAL COMERCIAL EN ALQUILER!
+
+📍 Av. Rosa Toro – San Luis, cerca de la Av. Canadá.
+
+💰 S/ 1,900 mensuales | 📐 70 m²
+
+✅ 3 ambientes amplios y ventilados.
+✅ 1 baño completo y 1 baño auxiliar.
+✅ Minicocina y patio de aseo.
+✅ Segundo piso – Oficina 202.
+
+✨ Excelente ubicación comercial, ideal para establecer tu negocio u oficina.
+
+📲 ¡Contáctame y agenda tu visita!`
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Viernes 27 de noviembre",
-            imagenes: ["img/27.jpg"],
-            copy: `🏡🔮 ¿Qué buscará el comprador inmobiliario en 2027?
+            diaSemana: "Sábado 5 de diciembre",
+            imagenes: ["img/5.jpg"],
+            copy: `🏡 ¡CASA EN VENTA EN CARABAYLLO!
 
-Los compradores están cada vez más informados: investigan, comparan y buscan propiedades que se adapten a su estilo de vida.
+📍 Urb. Santo Domingo, 4.ª etapa.
+💰 USD 110,000
 
-🔎 Estas serán algunas tendencias para observar:
+✅ 3 dormitorios y 1 baño.
+✅ Amplia sala-comedor y cocina.
+✅ Patio interior y lavandería.
+✅ 1 cochera y local comercial.
+✅ Segundo piso por desarrollar.
 
-📍 Ubicación y conectividad.
-💰 Precios y oportunidades.
-🏡 Nuevos formatos de vivienda.
-🐾 Necesidades familiares.
-💻 Tecnología en el hogar.
+🏗️ Parámetros para 4 pisos.
 
-✨ ¡El futuro inmobiliario no se adivina, se observa y se analiza!`
-        },
+✨ Ideal para vivienda, negocio o inversión. Cerca de parques, colegios y avenidas principales.
 
-        {
-            tipo: "imagen",
-            diaSemana: "Sábado 28 de noviembre",
-            imagenes: ["img/28.jpg"],
-            copy: `🏖️ ¡TU DEPA DE PLAYA EN PUNTA HERMOSA!
-
-📍 Av. Punta Hermosa, cerca del Malecón Norte.
-
-💰 USD 198,000
-✨ ¡No paga alcabala!
-
-🏡 Características:
-✅ 3 dormitorios, principal con baño privado.
-✅ Sala con balcón.
-✅ Cocina abierta y lavandería independiente.
-✅ Segundo piso con ascensor.
-✅ Cochera doble lineal.
-✅ Edificio exclusivo de solo 12 departamentos.
-
-🌊 A 5 minutos del Club Náutico, ideal para disfrutar todo el año.`
+📲 ¡Agenda tu visita!`
         }
     ]
 };
