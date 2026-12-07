@@ -6,84 +6,72 @@ const CONFIG_SEMANAL = {
     whatsappPublicaciones: "📞 Ruby Sánchez: 999.970.167",
     whatsappDestino: "",
     titulo: "Calendario Diciembre 2026",
-    rangoFechas: "Semana del martes 1 al sábado 5 de diciembre",
+    rangoFechas: "Semana del martes 8 al sábado 12 de diciembre",
     publicaciones: [
         {
             tipo: "imagen",
-            diaSemana: "Martes 1 de diciembre",
-            imagenes: ["img/1.jpg"],
-            copy: `🏡✨ Comprar para vivir no es lo mismo que comprar para invertir.
-
-Dos personas pueden elegir el mismo departamento, pero tener objetivos muy diferentes.
-
-❤️ Si compras para vivir, priorizarás ubicación, comodidad, distribución y calidad de vida.
-
-📈 Si compras para invertir, evaluarás rentabilidad, demanda de alquiler y valorización.
-
-🔑 ¡No existe una propiedad ideal para todos! La mejor elección es la que se adapta a tus necesidades y objetivos. 🤝  `
+            diaSemana: "Martes 8 de diciembre",
+            imagenes: ["img/8.jpg"],
+            copy: `💙✨ En este día especial, renovemos nuestra fe y compartamos esperanza con quienes más queremos. 🕊️`
         },
 
         {
             tipo: "video",
-            diaSemana: "Jueves 3 de diciembre",
-            imagenes: ["img/3.jpg"],
-            copy: `🏡 ¡DEPARTAMENTO AMOBLADO EN ALQUILER!
+            diaSemana: "Jueves 10 de diciembre",
+            imagenes: ["img/10.jpg"],
+            copy: `🏡 DEPARTAMENTO EN ALQUILER | PUEBLO LIBRE
 
-📍 Surco – Chacarilla
-💰 S/ 3,800 mensuales | 📐 64 m²
+✨ Acogedor, privado y tranquilo.
 
-✅ 2 dormitorios con clóset.
-✅ 1 baño completo.
-✅ Sala-comedor acogedora.
-✅ Cocina americana equipada con gas natural.
-✅ Lavadora y agua caliente.
-✅ 1 cochera techada.
-✅ Tercer piso con vista interna.
+📐 70 m² | Primer piso interior.
+🛏️ 2 dormitorios.
+🛁 2 baños completos.
+🧺 Lavandería y tendal propio.
 
-✨ Rooftop con terraza panorámica y zona de parrilla, accesibilidad para sillas de ruedas y seguridad los 365 días del año.
+👥 Máximo 2 personas.
+🐾 Mascotas pequeñas previa evaluación.
+
+💰 Alquiler: S/ 2,050 mensuales
 `
         },
 
         {
             tipo: "video",
-            diaSemana: "Viernes 4 de diciembre",
-            imagenes: ["img/4.jpg"],
-            copy: `🏢 ¡OFICINA O LOCAL COMERCIAL EN ALQUILER!
+            diaSemana: "Viernes 11 de diciembre",
+            imagenes: ["img/11.jpg"],
+            copy: `🏡 DEPARTAMENTO AMOBLADO EN ALQUILER | SURCO – CHACARILLA
 
-📍 Av. Rosa Toro – San Luis, cerca de la Av. Canadá.
+✨ Moderno, equipado y con excelente ubicación.
 
-💰 S/ 1,900 mensuales | 📐 70 m²
+📐 64 m² | Piso 3, vista interior.
+🛏️ 2 dormitorios.
+🛁 1 baño completo.
+🍽️ Cocina americana equipada.
+🚘 1 cochera techada.
+🌇 Rooftop con zona de parrilla.
+🐾 Se aceptan mascotas pequeñas.
 
-✅ 3 ambientes amplios y ventilados.
-✅ 1 baño completo y 1 baño auxiliar.
-✅ Minicocina y patio de aseo.
-✅ Segundo piso – Oficina 202.
-
-✨ Excelente ubicación comercial, ideal para establecer tu negocio u oficina.
-
-📲 ¡Contáctame y agenda tu visita!`
+💰 Alquiler: S/ 3,800 mensuales.
+🔑 Condiciones: 1x1.
+🔒 Seguridad 24 horas.`
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Sábado 5 de diciembre",
-            imagenes: ["img/5.jpg"],
-            copy: `🏡 ¡CASA EN VENTA EN CARABAYLLO!
+            diaSemana: "Sábado 12 de diciembre",
+            imagenes: ["img/12.jpg"],
+            copy: `🏢 OFICINA EN ALQUILER | SURCO
 
-📍 Urb. Santo Domingo, 4.ª etapa.
-💰 USD 110,000
+📍 Av. Tomás Marsano, a pasos de la Estación Ayacucho.
 
-✅ 3 dormitorios y 1 baño.
-✅ Amplia sala-comedor y cocina.
-✅ Patio interior y lavandería.
-✅ 1 cochera y local comercial.
-✅ Segundo piso por desarrollar.
+✅ Segundo piso con vista panorámica.
+✅ 3 ambientes versátiles.
+✅ Kitchenette y baño completo.
+✅ Ventanas antirruido.
+✅ Espacio para anuncio publicitario.
 
-🏗️ Parámetros para 4 pisos.
-
-✨ Ideal para vivienda, negocio o inversión. Cerca de parques, colegios y avenidas principales.
-
-📲 ¡Agenda tu visita!`
+💰 Alquiler: USD 1,000 / S/ 3,400
+🔑 Mantenimiento: S/ 120.`
         }
     ]
 };
