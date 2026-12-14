@@ -6,72 +6,87 @@ const CONFIG_SEMANAL = {
     whatsappPublicaciones: "📞 Ruby Sánchez: 999.970.167",
     whatsappDestino: "",
     titulo: "Calendario Diciembre 2026",
-    rangoFechas: "Semana del martes 8 al sábado 12 de diciembre",
+    rangoFechas: "Semana del martes 15 al sábado 19 de diciembre",
     publicaciones: [
         {
             tipo: "imagen",
-            diaSemana: "Martes 8 de diciembre",
-            imagenes: ["img/8.jpg"],
-            copy: `💙✨ En este día especial, renovemos nuestra fe y compartamos esperanza con quienes más queremos. 🕊️`
+            diaSemana: "Martes 15 de diciembre",
+            imagenes: ["img/15.jpg"],
+            copy: `📲 ¿Ya me sigues en Facebook?
+
+Descubre un espacio donde comparto consejos, tendencias, novedades y oportunidades del sector inmobiliario. 🏡
+
+Conoce mejor el mercado y toma decisiones más informadas.
+
+🤝 ¡Sígueme y mantengámonos conectados!`
         },
 
         {
             tipo: "video",
-            diaSemana: "Jueves 10 de diciembre",
-            imagenes: ["img/10.jpg"],
-            copy: `🏡 DEPARTAMENTO EN ALQUILER | PUEBLO LIBRE
+            diaSemana: "Jueves 17 de diciembre",
+            imagenes: ["img/17.jpg"],
+            copy: `🏡 CASA DE CAMPO EN VENTA | CIENEGUILLA
+💰 US$ 360,000
 
-✨ Acogedor, privado y tranquilo.
+Disfruta de la naturaleza y la tranquilidad en la tercera etapa de Cieneguilla, a 5 minutos del restaurante Mesa de Piedra.
 
-📐 70 m² | Primer piso interior.
-🛏️ 2 dormitorios.
-🛁 2 baños completos.
-🧺 Lavandería y tendal propio.
+✨ Características:
 
-👥 Máximo 2 personas.
-🐾 Mascotas pequeñas previa evaluación.
+5 habitaciones (3 en el primer piso).
 
-💰 Alquiler: S/ 2,050 mensuales
+2 habitaciones con baño privado.
+
+Amplia sala, comedor y cocina.
+
+Piscina, pérgola y parrilla.
+
+Jardín con potencial de expansión.
+
+Estacionamiento para 8 autos.
+
+✅ Sin gastos de mantenimiento.
+✅ Documentación en regla e independizada.
+
+📲 ¡Contáctame y agenda tu visita!
 `
         },
 
         {
             tipo: "video",
-            diaSemana: "Viernes 11 de diciembre",
-            imagenes: ["img/11.jpg"],
-            copy: `🏡 DEPARTAMENTO AMOBLADO EN ALQUILER | SURCO – CHACARILLA
+            diaSemana: "Viernes 18 de diciembre",
+            imagenes: ["img/18.jpg"],
+            copy: `🏗️ TERRENO INDUSTRIAL I-2 | CHILCA
+💰 VENTA: USD 495,000
 
-✨ Moderno, equipado y con excelente ubicación.
+Ubicado en Av. Las Palmeras, a 3 minutos de la Panamericana Sur (km 60).
+- Área: 5,223 m².
+- Zonificación industrial I-2.
+- Terreno plano y cercado.
+- Servicios de agua y luz.
+- Acceso para transporte pesado.
+✅ Independizado y libre de cargas.
 
-📐 64 m² | Piso 3, vista interior.
-🛏️ 2 dormitorios.
-🛁 1 baño completo.
-🍽️ Cocina americana equipada.
-🚘 1 cochera techada.
-🌇 Rooftop con zona de parrilla.
-🐾 Se aceptan mascotas pequeñas.
-
-💰 Alquiler: S/ 3,800 mensuales.
-🔑 Condiciones: 1x1.
-🔒 Seguridad 24 horas.`
+📲 ¡Contáctame y agenda tu visita!`
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Sábado 12 de diciembre",
-            imagenes: ["img/12.jpg"],
-            copy: `🏢 OFICINA EN ALQUILER | SURCO
+            diaSemana: "Sábado 19 de diciembre",
+            imagenes: ["img/19.jpg"],
+            copy: `🏖️ TERRENO EN VENTA | BUJAMA
+💰 USD 50,000
 
-📍 Av. Tomás Marsano, a pasos de la Estación Ayacucho.
+Ubicado en el Condominio Alto Bujama, a la altura del km 90 de la Panamericana Sur, distrito de Mala.
 
-✅ Segundo piso con vista panorámica.
-✅ 3 ambientes versátiles.
-✅ Kitchenette y baño completo.
-✅ Ventanas antirruido.
-✅ Espacio para anuncio publicitario.
+✨ Características:
+- Área: 147 m².
+- Mz. Y, lote 8.
+- Conexiones de luz, agua y desagüe.
+- Piscina, jardines y áreas comunes.
+- Mantenimiento: S/ 200.
+🏡 Ideal para construir tu casa de playa y disfrutar en familia.
 
-💰 Alquiler: USD 1,000 / S/ 3,400
-🔑 Mantenimiento: S/ 120.`
+📲 ¡Contáctame y agenda tu visita!`
         }
     ]
 };
